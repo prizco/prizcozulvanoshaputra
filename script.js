@@ -44,12 +44,9 @@ const achievements = [
 const projects = [
     // SLOT PROJECT BARU: isi di antara tanda kutip. Slot tanpa title tidak ditampilkan.
     // Contoh: date: "Nov 2026", title: "Nama Project", img: "project-baru.jpg"
-    { date: "", title: "", img: "",
-      desc: "" },
-    { date: "", title: "", img: "",
-      desc: "" },
-    { date: "", title: "", img: "",
-      desc: "" },
+
+    { date: "Des 2026", title: "Instalasi Flowmeter Ke Sistem bungker kapal", img: "project-sensor.jpg",
+      desc: "Sistem bungker kapal berfungsi untuk menghilangkan busa setelah kapal mengisi solar, jadi pada sensor terbaca solar tidak ada busa nya." },
     { date: "Ags 2026", title: "ROS pada ROV: Jaga Jarak Berbasis Sonar dengan SMC", img: "project-rov-smc.jpg",
       desc: "Sistem kendali berbasis ROS agar ROV menjaga jarak dari target bawah air memakai sonar real-time dan Sliding Mode Control, dengan arsitektur closed-loop sonar, SMC, dan thruster." },
     { date: "Jul 2026", title: "Ship Fuel Consumption Monitoring System", img: "project-fuel.jpg",
