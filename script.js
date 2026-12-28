@@ -4,7 +4,7 @@
    ============================================================ */
 
 const experience = [
-    { date: "Okt 2026 – Sekarang", title: "Field Engineer", org: "PT Indo Trans Teknologi", points: [
+    { date: "Okt 2026 – Sekarang", title: "Field Engineer", org: "PT Indo Trans Teknologi, Surabaya", points: [
         "Melakukan maintenance sensor di kapal.",
         "Melakukan instalasi sensor pada sistem kapal.",
         "Membuat dan memasang bracket sensor di kapal."
