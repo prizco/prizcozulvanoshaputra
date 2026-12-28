@@ -4,6 +4,11 @@
    ============================================================ */
 
 const experience = [
+    { date: "Okt 2026 – Sekarang", title: "Field Engineer", org: "PT Indo Trans Teknologi", points: [
+        "Melakukan maintenance sensor di kapal.",
+        "Melakukan instalasi sensor pada sistem kapal.",
+        "Membuat dan memasang bracket sensor di kapal."
+    ]},
     { date: "Apr 2026 – Okt 2026", title: "Technical Support Engineer", org: "PT Indo Trans Teknologi, Surabaya", points: [
         "Memantau tingkat konsumsi bahan bakar kapal menggunakan sensor seperti Flow Meter.",
         "Memantau kesehatan mesin, batas RPM maksimum, dan performa komponen kapal untuk mencegah kerusakan.",
@@ -37,6 +42,14 @@ const achievements = [
 ];
 
 const projects = [
+    // SLOT PROJECT BARU: isi di antara tanda kutip. Slot tanpa title tidak ditampilkan.
+    // Contoh: date: "Nov 2026", title: "Nama Project", img: "project-baru.jpg"
+    { date: "", title: "", img: "",
+      desc: "" },
+    { date: "", title: "", img: "",
+      desc: "" },
+    { date: "", title: "", img: "",
+      desc: "" },
     { date: "Ags 2026", title: "ROS pada ROV: Jaga Jarak Berbasis Sonar dengan SMC", img: "project-rov-smc.jpg",
       desc: "Sistem kendali berbasis ROS agar ROV menjaga jarak dari target bawah air memakai sonar real-time dan Sliding Mode Control, dengan arsitektur closed-loop sonar, SMC, dan thruster." },
     { date: "Jul 2026", title: "Ship Fuel Consumption Monitoring System", img: "project-fuel.jpg",
@@ -125,7 +138,7 @@ document.getElementById("achievement-list").innerHTML = achievements.map(a => `
         ${imgSlot(a.img, "Foto " + a.title)}
     </div>`).join("");
 
-document.getElementById("project-list").innerHTML = projects.map(p => `
+document.getElementById("project-list").innerHTML = projects.filter(p => p.title).map(p => `
     <div class="project-card">
         ${imgSlot(p.img, "Gambar " + p.title, "project-image")}
         <div class="project-content">
